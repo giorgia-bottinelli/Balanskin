@@ -1,2 +1,2 @@
 # Balanskin
-The balanced skincare for everyday life
+A balanced skincare and mindset for everyday life
