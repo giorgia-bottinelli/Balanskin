@@ -1,8 +1,27 @@
-.header {
-    }
-.nav-link
-.main {
-    }
-.footer {
-    color: ;
-    }
+/* Stile unico per tutte le pagine del sito */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: #593B46;
+    background-color: #FFF5EF;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Lora", serif;
+    font-weight: 600;
+}
+
+p {
+    font-weight: 400;
+}
