@@ -56,7 +56,7 @@ p {
 .nav-link:hover {
     color: #E4BCC6;
 }
-/*HERO IMAGE*/
+/*1. BALANSKIN - HERO IMAGE*/
 .hero-image {
     background-image: url('./imgs/hero-image-first.jpg');
     background-position: center;
@@ -140,6 +140,25 @@ p {
     margin-bottom: 1rem;
 }
 
+/*2.REVIEW PAGE*/
+.product-reviews {
+    max-width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.product-reviews h1 {
+    font-size: 2.5rem;
+}
+
+.product-reviews p {
+    font-size: 1.1rem;
+}
+
+#productCarousel { /*carousel style of review page*/
+    max-width: 500px;
+    margin: auto;
+}
 
 /*footer*/
 
