@@ -1,4 +1,4 @@
-/* Stile unico per tutte le pagine del sito */
+/* style used across all html of this site */
 * {
     box-sizing: border-box;
 }
@@ -56,6 +56,13 @@ p {
 .nav-link:hover {
     color: #E4BCC6;
 }
+/*HERO IMAGE*/
+.hero-image {
+    background-image: url('./imgs/hero-image-first.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 80vh;
+}
 
 /*footer*/
 
@@ -66,7 +73,7 @@ p {
     text-align: center;
 }
 
-.footer a {
+.footer a {     /*modify hrefs, link in the footer*/
     color: #FFF5EF;
     font-size: 1.5rem;
     text-decoration: none;
