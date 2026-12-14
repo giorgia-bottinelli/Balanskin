@@ -41,7 +41,7 @@ p {
     font-size: 2rem;
     font-weight: 600;
     color: #FFF5EF;
-    text-decoration: none;
+    text-decoration: none; /*doesn't shoe the underlining of the link*/
 }
 
 .nav-link {
@@ -54,5 +54,25 @@ p {
 /*shows when i hover over text with my cursor*/
 
 .nav-link:hover {
+    color: #E4BCC6;
+}
+
+/*footer*/
+
+.footer {
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer a {
+    color: #FFF5EF;
+    font-size: 1.5rem;
+    text-decoration: none;
+    margin: 0.5rem;
+}
+
+.footer a:hover {
     color: #E4BCC6;
 }
