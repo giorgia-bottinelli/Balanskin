@@ -191,6 +191,7 @@ p {
     background-color: #593B46;
     color: #FFF5EF;
     padding: 1rem;
+    position: static;
 }
 
 .product-link { /*links to online stores for products*/
@@ -254,12 +255,22 @@ p {
     }
 
 }
-/*carousel responsiveness to media*/
-@media (max-width: 767px) {
+/*carousel responsiveness to smartphone*/
+@media (max-width: 767px) { 
+
+    #productCarousel {
+        width: 100%;
+    }
 
     .carousel-item img {
         width: 100%;
         height: auto;
+        display: block;
+    }
+
+    .carousel-caption {
+        position: static;
+        padding: 1rem;
     }
 
 }
