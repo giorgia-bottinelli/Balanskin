@@ -25,3 +25,34 @@ h3 {
 p {
     font-weight: 400;
 }
+
+/*header and nav*/
+
+.header {
+    background-color: #593B46;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #FFF5EF;
+    text-decoration: none;
+}
+
+.nav-link {
+    display: inline-block;
+    color: #FFF5EF;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+/*shows when i hover over text with my cursor*/
+
+.nav-link:hover {
+    color: #E4BCC6;
+}
