@@ -161,7 +161,7 @@ p {
     display: none;
 }
 
-/*2.REVIEW PAGE*/
+/*REVIEW CAROUSEL*/
 .product-reviews {
     max-width: 90%;
     margin: auto;
@@ -192,6 +192,20 @@ p {
     background-color: #593B46;
     color: #FFF5EF;
     padding: 1rem;
+}
+
+.product-link { /*links to online stores for products*/
+    display: inline-block;
+    background-color: #FFF5EF;
+    color: #593B46;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.product-link:hover {
+    background-color: #E4BCC6;
+    color: #593B46;
 }
 
 /*footer*/

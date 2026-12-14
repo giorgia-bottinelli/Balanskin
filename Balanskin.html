@@ -69,17 +69,17 @@
 
             <div class="routine-buttons">
 
-    <button onclick="showMorning()">
+                <button onclick="showMorning()">
         <i class="bi bi-sun"></i> Morning
     </button>
 
-    <button onclick="showNight()">
+                <button onclick="showNight()">
         <i class="bi bi-moon"></i> Night
     </button>
 
-</div>
+            </div>
 
-            <div class="morning-routine" id="mornign">
+            <div class="morning-routine" id="morning">
 
                 <h3>Morning routine</h3>
 
@@ -100,7 +100,88 @@
             </div>
 
         </section>
+        <section class="product-reviews">
 
+            <h1>The skin edit.</h1>
+
+            <p>Fewer products, better choices.</p>
+
+            <div id="productCarousel" class="carousel slide">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+
+                        <img src="./imgs/carousel/cleanser-negative.jpg" class="d-block w-100" alt="Facial cleanser negative review">
+                        <div class="carousel-caption d-block">
+
+                            <h5>Product name</h5>
+
+                            <p>My personal review of this product.</p>
+                            <a href="https://www.ovs.it/it/it/p/madagascar-centella-ampoule-foam-125ml---skincare-coreana-002163244.html" target="_blank" class="product-link">
+        Shop at OVS
+    </a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="./imgs/carousel/sunscreen.jpg" class="d-block w-100" alt="Facial sunscreen">
+                        <div class="carousel-caption d-block">
+
+                            <h5>Product name</h5>
+
+                            <p>My personal review of this product.</p>
+                            <a href="https://www.ovs.it/it/it/p/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml---skincare-coreana-002163083.html" target="_blank" class="product-link">
+    Shop at OVS </a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="./imgs/carousel/serum.jpg" class="d-block w-100" alt="Facial serum">
+                        <div class="carousel-caption d-block">
+
+                            <h5>Product name</h5>
+
+                            <p>My personal review of this product.</p>
+                            <a href="https://www.douglas.it/it/p/5010377006" target="_blank" class="product-link">
+    Shop at Douglas
+</a>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- carousel inner closes here (TAKEN FROM TUTORIALS POINT) -->
+
+                <!-- button to go back and forth for carousel-->
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+                    <span class="visually-hidden">Previous</span>
+
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+
+
+
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+
+
+<span class="visually-hidden">Next</span>
+
+
+
+</button>
+
+            </div>
+            <!--end of carousel-->
+
+        </section>
     </main>
     <footer class="footer">
 
@@ -121,6 +202,12 @@
         </div>
 
     </footer>
+
+    <script src="./balanskin-script.js"></script>
+
+    <!-- Bootstrap JS for carousel responsiveness -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 
 </html>
