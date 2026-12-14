@@ -96,6 +96,24 @@ p {
     margin-bottom: 2rem;
 }
 
+.about-myphoto {
+    width: 100%;
+    height: auto;
+}
+
+.about-mytext {
+    padding: 1rem;
+}
+
+.about-mytext h3 {
+    font-size: 1.6rem;
+}
+
+.about-mytext p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
 /*footer*/
 
 .footer {
@@ -114,4 +132,23 @@ p {
 
 .footer a:hover {
     color: #E4BCC6;
+}
+
+/*responsiveness to COMPUTER-if 750 px or wider it will apply*/
+@media (min-width: 750px) {
+
+    .about-me {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .about-myphoto {
+        width: 35%;
+    }
+
+    .about-mytext {
+        width: 65%;
+    }
+
 }
