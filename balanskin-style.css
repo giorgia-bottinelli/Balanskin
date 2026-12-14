@@ -62,6 +62,24 @@ p {
     background-position: center;
     background-size: cover;
     height: 80vh;
+    color: #FFF5EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
 }
 
 /*footer*/
