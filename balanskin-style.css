@@ -182,12 +182,11 @@ p {
     margin: auto;
 }
 
-#productCarousel .carousel-item img { /*here I used copilot ot help fix imgs dimension in carousel*/
-    width: 90%;
-    height: 400px;
-    object-fit: cover;
-
+.carousel-item img {
+    width: 100%;
+    height: auto;
 }
+
 .carousel-caption { /*style of review text*/
     background-color: #593B46;
     color: #FFF5EF;
@@ -252,6 +251,15 @@ p {
 
     .about-mytext {
         width: 65%;
+    }
+
+}
+/*carousel responsiveness to media*/
+@media (max-width: 767px) {
+
+    .carousel-item img {
+        width: 100%;
+        height: auto;
     }
 
 }
