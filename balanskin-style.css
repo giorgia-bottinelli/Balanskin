@@ -144,6 +144,7 @@ p {
 .product-reviews {
     max-width: 90%;
     margin: auto;
+    padding: 3rem 2%;
     text-align: center;
 }
 
@@ -155,9 +156,15 @@ p {
     font-size: 1.1rem;
 }
 
-#productCarousel { /*carousel style of review page*/
+#productCarousel { /*carousel details*/
     max-width: 500px;
     margin: auto;
+}
+
+.carousel-caption { /*style of review text*/
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 1rem;
 }
 
 /*footer*/
