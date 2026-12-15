@@ -307,7 +307,6 @@ p {
     .about-me {
         display: flex;
         align-items: center;
-        gap: 2rem;
     }
 
     .about-myphoto {
@@ -315,16 +314,17 @@ p {
     }
 
     .about-mytext {
-        width: 65%;
+        width: 60%;
+        margin-left: 5%;
     }
 
     .lifestyle-articles {
-    display: flex;
-    gap: 2rem;
-}
+        display: flex;
+        justify-content: center;
+    }
 
-.lifestyle-article {
-    width: 33%;
-}
-
+    .lifestyle-article {
+        width: 30%;
+        margin: 1%;
+    }
 }
