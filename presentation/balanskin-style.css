@@ -1,0 +1,331 @@
+/* style used across all html of this site */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    color: #593B46;
+    background-color: #FFF5EF;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+p {
+    font-weight: 400;
+}
+
+/*header and nav*/
+
+.header {
+    background-color: #593B46;
+    padding: 1.5rem;
+}
+
+.header .navbar {
+    width: 100%;
+    padding: 0;
+}
+
+.brand {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #FFF5EF;
+    text-decoration: none; /*doesn't shoe the underlining of the link*/
+}
+
+.nav-link {
+    display: inline-block;
+    color: #FFF5EF;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+/*shows when i hover over text with my cursor*/
+
+.nav-link:hover {
+    color: #E4BCC6;
+}
+/*1. BALANSKIN - HERO IMAGE*/
+.hero-image {
+    background-image: url('./imgs/hero-image-first.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 80vh;
+    color: #FFF5EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+}
+/*GREETING*/
+
+.salutation {
+    background-color: #E4BCC6;
+    color: #593B46;
+    font-size: 1.2rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+/*introduction to my page*/
+
+.introduction {
+    max-width: 90%;
+    margin: auto;
+    padding: 3rem 2%;
+}
+
+.introduction h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.about-myphoto {
+    width: 100%;
+    height: auto;
+}
+
+.about-mytext {
+    padding: 1rem;
+}
+
+.about-mytext h3 {
+    font-size: 1.6rem;
+}
+
+.about-mytext p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/*skincare section: day and night*/
+.skincare-routine {
+    max-width: 90%;
+    margin: auto;
+    padding: 3rem 2%;
+    text-align: center;
+}
+
+.skincare-routine h2 {
+    font-size: 2rem;
+}
+
+.routine-buttons {/*buttons for day and night*/
+    margin-bottom: 2rem;
+}
+
+.routine-buttons button { 
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 1rem 2rem;
+    margin: 0.5rem;
+    border: 1px solid #593B46;
+    font-family: "Lora", serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.routine-buttons button:hover {
+    background-color: #E4BCC6;
+    color: #593B46;
+}
+
+.morning-routine {
+    background-color: #E4BCC6;
+    color: #593B46;
+    padding: 2rem;
+    margin-bottom: 1rem;
+}
+
+.evening-routine {
+    background-color: #352B39;
+    color: #FFF5EF;
+    padding: 2rem;
+    margin-bottom: 1rem;
+    display: none;
+}
+
+/*REVIEW CAROUSEL*/
+.product-reviews {
+    max-width: 90%;
+    margin: auto;
+    padding: 3rem 2%;
+    text-align: center;
+}
+
+.product-reviews h1 {
+    font-size: 2.5rem;
+}
+
+.product-reviews p {
+    font-size: 1.1rem;
+}
+
+#productCarousel { /*carousel details*/
+    max-width: 500px;
+    margin: auto;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-caption { /*style of review text*/
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 1rem;
+    position: static;
+}
+
+.product-link { /*links to online stores for products*/
+    display: inline-block;
+    background-color: #FFF5EF;
+    color: #593B46;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.product-link:hover {
+    background-color: #E4BCC6;
+    color: #593B46;
+}
+/*LIFESTYLE PAGE*/
+.lifestyle-introduction {
+    text-align: center;
+    padding: 3rem 2%;
+}
+
+.lifestyle-introduction h1 {
+    font-size: 2.5rem;
+}
+
+.lifestyle-articles { /* Lifestyle articles style of the section */
+    max-width: 90%;
+    margin: auto;
+    padding: 2rem;
+}
+
+.lifestyle-article { /*single style for articles*/
+    background-color: #E4BCC6;
+    color: #593B46;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.lifestyle-article img {
+    width: 100%;
+    height: auto;
+}
+
+.lifestyle-article h2 {
+    font-size: 1.5rem;
+}
+
+.lifestyle-article p {
+    line-height: 1.6;
+}
+
+.skincare-wisdom { /* General skincare advice */
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.skincare-wisdom h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.skincare-wisdom h3 {
+    font-size: 1.5rem;
+}
+
+.skincare-wisdom p {
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+
+/*footer*/
+
+.footer {
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer a {     /*modify hrefs, link in the footer*/
+    color: #FFF5EF;
+    font-size: 1.5rem;
+    text-decoration: none;
+    margin: 0.5rem;
+}
+
+.footer a:hover {
+    color: #E4BCC6;
+}
+
+/*BACK TO TOP ID LINK*/
+.back-to-top {
+    margin-top: 1.5rem;
+}
+
+.back-to-top a {
+    font-size: 1rem;
+}
+
+/*responsiveness to COMPUTER-if 750 px or wider it will apply*/
+@media (min-width: 750px) {
+
+    .about-me {
+        display: flex;
+        align-items: center;
+    }
+
+    .about-myphoto {
+        width: 35%;
+    }
+
+    .about-mytext {
+        width: 60%;
+        margin-left: 5%;
+    }
+
+    .lifestyle-articles {
+        display: flex;
+        justify-content: center;
+    }
+
+    .lifestyle-article {
+        width: 30%;
+        margin: 1%;
+    }
+}

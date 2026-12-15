@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600&display=swap');
+
+.reveal-viewport {
+    background-color: #FFF5EF;
+}
+
+.reveal {
+    font-family: "Lora", serif;
+    color: #593B46;
+    font-size: 30px;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+    font-family: "Lora", serif;
+    color: #593B46;
+    font-weight: 600;
+    text-transform: none;
+}
+
+.reveal strong {
+    color: #593B46;
+}
