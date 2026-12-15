@@ -10,7 +10,6 @@ body {
     font-family: "Lora", serif;
     font-optical-sizing: auto;
     font-weight: 400;
-    font-style: normal;
     color: #593B46;
     background-color: #FFF5EF;
 }
@@ -18,7 +17,6 @@ body {
 h1,
 h2,
 h3 {
-    font-family: "Lora", serif;
     font-weight: 600;
 }
 
@@ -80,6 +78,15 @@ p {
 
 .hero-content p {
     font-size: 1.2rem;
+}
+/*GREETING*/
+
+.salutation {
+    background-color: #E4BCC6;
+    color: #593B46;
+    font-size: 1.2rem;
+    padding: 2rem;
+    text-align: center;
 }
 
 /*introduction to my page*/
@@ -207,6 +214,63 @@ p {
     background-color: #E4BCC6;
     color: #593B46;
 }
+/*LIFESTYLE PAGE*/
+.lifestyle-introduction {
+    text-align: center;
+    padding: 3rem 2%;
+}
+
+.lifestyle-introduction h1 {
+    font-size: 2.5rem;
+}
+
+.lifestyle-articles { /* Lifestyle articles style of the section */
+    max-width: 90%;
+    margin: auto;
+    padding: 2rem;
+}
+
+.lifestyle-article { /*single style for articles*/
+    background-color: #E4BCC6;
+    color: #593B46;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.lifestyle-article img {
+    width: 100%;
+    height: auto;
+}
+
+.lifestyle-article h2 {
+    font-size: 1.5rem;
+}
+
+.lifestyle-article p {
+    line-height: 1.6;
+}
+
+.skincare-wisdom { /* General skincare advice */
+    background-color: #593B46;
+    color: #FFF5EF;
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.skincare-wisdom h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.skincare-wisdom h3 {
+    font-size: 1.5rem;
+}
+
+.skincare-wisdom p {
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
 
 /*footer*/
 
@@ -254,23 +318,13 @@ p {
         width: 65%;
     }
 
+    .lifestyle-articles {
+    display: flex;
+    gap: 2rem;
 }
-/*carousel responsiveness to smartphone*/
-@media (max-width: 767px) { 
 
-    #productCarousel {
-        width: 100%;
-    }
-
-    .carousel-item img {
-        width: 100%;
-        height: auto;
-        display: block;
-    }
-
-    .carousel-caption {
-        position: static;
-        padding: 1rem;
-    }
+.lifestyle-article {
+    width: 33%;
+}
 
 }
