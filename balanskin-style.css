@@ -29,10 +29,11 @@ p {
 .header {
     background-color: #593B46;
     padding: 1.5rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+}
+
+.header .navbar {
+    width: 100%;
+    padding: 0;
 }
 
 .brand {
